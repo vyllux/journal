@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Журнал посещаемости</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <h1 id="subjectTitle">Математика</h1>
+      <a href="index.html" class="home-btn">← На главную</a>
+    </header>
+
+    <div class="stats-panel" id="statsPanel">
+      <div class="stat-card">
+        <span class="stat-label">Посещаемость</span>
+        <strong class="stat-value" id="statTotalPercent">0%</strong>
+      </div>
+      <div class="stat-card stat-present">
+        <span class="stat-label">Присутствовали (Б)</span>
+        <strong class="stat-value" id="statPresentCount">0</strong>
+      </div>
+      <div class="stat-card stat-absent">
+        <span class="stat-label">Пропуски (Н)</span>
+        <strong class="stat-value" id="statAbsentCount">0</strong>
+      </div>
+      <div class="stat-card stat-late">
+        <span class="stat-label">Опоздания (О)</span>
+        <strong class="stat-value" id="statLateCount">0</strong>
+      </div>
+      <div class="stat-card stat-excused">
+        <span class="stat-label">Уважительная (У)</span>
+        <strong class="stat-value" id="statExcusedCount">0</strong>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="studentNameInput" placeholder="ФИО ученика (например, Иванов И.И.)">
+      <button id="addStudentBtn" class="btn-primary">Добавить ученика</button>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="dateInput" placeholder="Новая дата (например, 05.12)">
+      <button id="addDateBtn" class="btn-secondary">Добавить дату</button>
+    </div>
+    
+    <div class="table-wrapper">
+      <table class="journal-table" id="journalTable">
+        <thead id="journalHead">
+        </thead>
+        <tbody id="journalBody">
+        </tbody>
+      </table>
+    </div>
+
+    <div class="legend">
+      <span><i class="dot present"></i> Б — Был</span>
+      <span><i class="dot absent"></i> Н — Не был</span>
+      <span><i class="dot late"></i> О — Опоздал</span>
+      <span><i class="dot excused"></i> У — Уважительная</span>
+    </div>
+  </div>
+
+  <script src="Student.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
